@@ -1,0 +1,320 @@
+Python 3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)] on win32
+Enter "help" below or click "Help" above for more information.
+
+= RESTART: C:/Users/achki069/AppData/Local/Programs/Python/Python314/A2_PART1.py
+*******************************************
+*                                         *
+* __Welcome to my math quiz-generator__ * *
+*                                         *
+*******************************************
+
+What is your name? Areej
+Hi Areej. Are you in? Enter 
+1 for elementary school
+2 for high school or
+3 or other character(s) for none of the above?
+1
+
+***************************************************************************
+*                                                                         *
+* __Areej, welcome to my quiz-generator for elementary school students.__ *
+*                                                                         *
+***************************************************************************
+
+Areej what would you like to practice? Enter
+0 for inverse of exponentiation
+1 for exponentiation
+0
+How many practice questions would you like to do? Enter 0, 1, or 2: 2
+Areej, here is your 2 questions:
+Question 1:
+2 to what is 4 i.e. what is the result of log_2 (4)? 2
+Question 2:
+2 to what is 1 i.e. what is the result of log_2 (1)? 0
+Congratulations Areej! You'll probably get an A tomorrow.
+Good bye Areej!
+
+
+==== RESTART: C:/Users/achki069/AppData/Local/Programs/Python/Python314/A2_PART1.py ====
+*******************************************
+*                                         *
+* __Welcome to my math quiz-generator__ * *
+*                                         *
+*******************************************
+
+What is your name? Areej
+Hi Areej. Are you in? Enter 
+1 for elementary school
+2 for high school or
+3 or other character(s) for none of the above?
+Ah
+Areej, you are not  a target audience for this software.
+Good bye Areej!
+
+
+==== RESTART: C:/Users/achki069/AppData/Local/Programs/Python/Python314/A2_PART1.py ====
+*******************************************
+*                                         *
+* __Welcome to my math quiz-generator__ * *
+*                                         *
+*******************************************
+
+What is your name? Arya Stark
+Hi Arya Stark. Are you in? Enter 
+1 for elementary school
+2 for high school or
+3 or other character(s) for none of the above?
+2
+
+*********************************************************************
+*                                                                   *
+* __quadratic equation, a·x^2 + b·x + c= 0, solver for Arya Stark__ *
+*                                                                   *
+*********************************************************************
+
+Arya Stark, would you like a quadratic equation solved? YeS
+Good choice!
+Enter the coefficient a: 1
+Enter the coefficient b: 2
+Enter the coefficient c: 3
+The quadratic equation 1.0·x^2 + 2.0·x + 3.0 = 0
+has the following two complex roots:
+-1.0 + i 1.4142135623730951
+and
+-1.0 - i 1.4142135623730951
+Arya Stark, would you like a quadratic equation solved?           yeS
+Good choice!
+Enter the coefficient a: -1
+Enter the coefficient b: 10
+Enter the coefficient c: 36
+The quadratic equation -1.0·x^2 + 10.0·x + 36.0 = 0
+has the following real roots:
+-2.810249675906654 and 12.810249675906654
+Arya Stark, would you like a quadratic equation solved? YES
+Good choice!
+Enter the coefficient a: 0
+Enter the coefficient b: 2,5
+Traceback (most recent call last):
+  File "C:/Users/achki069/AppData/Local/Programs/Python/Python314/A2_PART1.py", line 195, in <module>
+    b = float(input("Enter the coefficient b: "))
+ValueError: could not convert string to float: '2,5'
+
+==== RESTART: C:/Users/achki069/AppData/Local/Programs/Python/Python314/A2_PART1.py ====
+*******************************************
+*                                         *
+* __Welcome to my math quiz-generator__ * *
+*                                         *
+*******************************************
+
+What is your name? Arya Stark
+Hi Arya Stark. Are you in? Enter 
+1 for elementary school
+2 for high school or
+3 or other character(s) for none of the above?
+2
+
+*********************************************************************
+*                                                                   *
+* __quadratic equation, a·x^2 + b·x + c= 0, solver for Arya Stark__ *
+*                                                                   *
+*********************************************************************
+
+Arya Stark, would you like a quadratic equation solved? YES
+Good choice!
+Enter the coefficient a: 0
+Enter the coefficient b: 2.5
+Enter the coefficient c: 3.246
+The linear equation 2.5·x + 3.246 = 0
+has the following root/solution: -1.2984
+Arya Stark, would you like a quadratic equation solved? yes
+Good choice!
+Enter the coefficient a: 0
+Enter the coefficient b: 0
+Enter the coefficient c: 2.5
+The quadratic equation 0.0·x + 2.5 = 0
+is satisfied for no number x
+Arya Stark, would you like a quadratic equation solved? yes
+Good choice!
+Enter the coefficient a: 0
+Enter the coefficient b: 0
+Enter the coefficient c: 0
+The quadratic equation 0.0·x + 0.0 = 0
+is satisfied for all numbers x
+Arya Stark, would you like a quadratic equation solved? NO
+Good bye Arya Stark!
+
+
+==== RESTART: C:/Users/achki069/AppData/Local/Programs/Python/Python314/A2_PART1.py ====
+*******************************************
+*                                         *
+* __Welcome to my math quiz-generator__ * *
+*                                         *
+*******************************************
+
+What is your name?  Ji-Ah
+Hi  Ji-Ah. Are you in? Enter 
+1 for elementary school
+2 for high school or
+3 or other character(s) for none of the above?
+1
+
+****************************************************************************
+*                                                                          *
+* __ Ji-Ah, welcome to my quiz-generator for elementary school students.__ *
+*                                                                          *
+****************************************************************************
+
+ Ji-Ah what would you like to practice? Enter
+0 for inverse of exponentiation
+1 for exponentiation
+5
+Invalid chose. Only 0 or 1 is accepted.
+Good bye  Ji-Ah!
+
+
+==== RESTART: C:/Users/achki069/AppData/Local/Programs/Python/Python314/A2_PART1.py ====
+*******************************************
+*                                         *
+* __Welcome to my math quiz-generator__ * *
+*                                         *
+*******************************************
+
+What is your name? Hippolyta
+Hi Hippolyta. Are you in? Enter 
+1 for elementary school
+2 for high school or
+3 or other character(s) for none of the above?
+1
+
+*******************************************************************************
+*                                                                             *
+* __Hippolyta, welcome to my quiz-generator for elementary school students.__ *
+*                                                                             *
+*******************************************************************************
+
+Hippolyta what would you like to practice? Enter
+0 for inverse of exponentiation
+1 for exponentiation
+0
+How many practice questions would you like to do? Enter 0, 1, or 2: 0
+Zero questions. OK. Good bye
+Good bye Hippolyta!
+
+
+==== RESTART: C:/Users/achki069/AppData/Local/Programs/Python/Python314/A2_PART1.py ====
+*******************************************
+*                                         *
+* __Welcome to my math quiz-generator__ * *
+*                                         *
+*******************************************
+
+What is your name? Leti
+Hi Leti. Are you in? Enter 
+1 for elementary school
+2 for high school or
+3 or other character(s) for none of the above?
+1
+
+**************************************************************************
+*                                                                        *
+* __Leti, welcome to my quiz-generator for elementary school students.__ *
+*                                                                        *
+**************************************************************************
+
+Leti what would you like to practice? Enter
+0 for inverse of exponentiation
+1 for exponentiation
+1
+How many practice questions would you like to do? Enter 0, 1, or 2: 5
+Only 0,1, or 2 are valid choices for the number of questions.
+Good bye Leti!
+
+
+==== RESTART: C:/Users/achki069/AppData/Local/Programs/Python/Python314/A2_PART1.py ====
+*******************************************
+*                                         *
+* __Welcome to my math quiz-generator__ * *
+*                                         *
+*******************************************
+
+What is your name? Wolf
+Hi Wolf. Are you in? Enter 
+1 for elementary school
+2 for high school or
+3 or other character(s) for none of the above?
+1
+
+**************************************************************************
+*                                                                        *
+* __Wolf, welcome to my quiz-generator for elementary school students.__ *
+*                                                                        *
+**************************************************************************
+
+Wolf what would you like to practice? Enter
+0 for inverse of exponentiation
+1 for exponentiation
+1
+How many practice questions would you like to do? Enter 0, 1, or 2: 1
+Wolf, here is your 1 questions:
+Question 1:
+What is the result of 2^2? 4
+Congratulations Wolf! You'll probably get an A tomorrow.
+Good bye Wolf!
+
+
+elementary_school_quiz(0,2)
+Question 1:
+2 to what is 64 i.e. what is the result of log_2 (64)? 6
+Question 2:
+2 to what is 4 i.e. what is the result of log_2 (4)? 2
+2
+elementary_school_quiz(0,1)
+Question 1:
+2 to what is 8 i.e. what is the result of log_2 (8)? 3
+1
+elementary_school_quiz(0,1)
+Question 1:
+2 to what is 1024 i.e. what is the result of log_2 (1024)? 8
+0
+elementary_school_quiz(1,1)
+Question 1:
+What is the result of 2^1? 2
+1
+
+
+ high_school_quiz(1,3,1)
+ 
+SyntaxError: unexpected indent
+high_school_quiz(1,3,1)
+The quadratic equation 1·x^2 + 3·x + 1 = 0
+has the following real roots:
+-0.3819660112501051 and -2.618033988749895
+
+high_school_quiz(3,2,15)
+The quadratic equation 3·x^2 + 2·x + 15 = 0
+has the following two complex roots:
+-0.3333333333333333 + i 2.2110831935702664
+and
+-0.3333333333333333 - i 2.2110831935702664
+>>> 
+>>> high_school_quiz(3,2,-15)
+The quadratic equation 3·x^2 + 2·x + -15 = 0
+has the following real roots:
+1.9274433277084226 and -2.5941099943750894
+>>> 
+>>> high_school_quiz(1,2,1)
+The quadratic equation 1·x^2 + 2·x + 1 = 0
+has only one solution, a real root:
+-1.0
+>>> 
+>>> high_school_quiz(0,0,0)
+The quadratic equation 0·x + 0 = 0
+is satisfied for all numbers x
+>>> 
+>>> high_school_quiz(0,2,4)
+The linear equation 2·x + 4 = 0
+has the following root/solution: -2.0
+>>> 
+>>> high_school_quiz(0,0,10)
+The quadratic equation 0·x + 10 = 0
+is satisfied for no number x
